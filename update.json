@@ -1,0 +1,20 @@
+{
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "apkUrl": "https://github.com/rt-devLOL/aliceinendworld-rel/releases/download/v1.0.0/AliceInEndWorld.bin",
+  "apkMirrors": [
+    "https://ghfast.top/https://github.com/rt-devLOL/aliceinendworld-rel/releases/download/v1.0.0/AliceInEndWorld.bin",
+    "https://gh.nxnow.top/https://github.com/rt-devLOL/aliceinendworld-rel/releases/download/v1.0.0/AliceInEndWorld.bin",
+    "https://v6.gh-proxy.com/https://github.com/rt-devLOL/aliceinendworld-rel/releases/download/v1.0.0/AliceInEndWorld.bin",
+    "https://hk.gh-proxy.com/https://github.com/rt-devLOL/aliceinendworld-rel/releases/download/v1.0.0/AliceInEndWorld.bin",
+    "https://gh-proxy.org/https://github.com/rt-devLOL/aliceinendworld-rel/releases/download/v1.0.0/AliceInEndWorld.bin",
+    "https://gh-proxy.com/https://github.com/rt-devLOL/aliceinendworld-rel/releases/download/v1.0.0/AliceInEndWorld.bin",
+    "https://gh.chjina.com/https://github.com/rt-devLOL/aliceinendworld-rel/releases/download/v1.0.0/AliceInEndWorld.bin",
+    "https://github.com/rt-devLOL/aliceinendworld-rel/releases/download/v1.0.0/AliceInEndWorld.bin"
+  ],
+  "sizeBytes": 199352800,
+  "sha256": "9acf0ac3a434ab3374a5bf30f611c72ee6a80040039c31fcc3b5bef8c7ee86b3",
+  "forceUpdate": false,
+  "changelog": "1. 终末世界的爱丽丝 Android 初始移植版（ARM64 IL2CPP，60 FPS）\n2. 16:9 背景与 CG 完整适配（纯黑边无裁剪）\n3. 设置界面全中文汉化、窗口模式默认全屏窗口并锁定\n4. 设置页内置检查更新（支持整包多镜像分片热更新与增量补丁）",
+  "diagUploadUrl": ""
+}
